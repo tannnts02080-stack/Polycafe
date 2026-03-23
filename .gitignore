@@ -1,0 +1,26 @@
+# Bỏ qua thư mục build và dependencies của VueJS
+polycafe-vue/node_modules/
+polycafe-vue/dist/
+polycafe-vue/.env*
+
+# Bỏ qua thư mục build của Spring Boot
+polycafe-api/target/
+polycafe-api/bin/
+polycafe-api/*.jar
+polycafe-api/*.war
+
+# Bỏ qua file cấu hình của Eclipse/IntelliJ
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+.vscode/
+
+# Thư mục chứa hình ảnh upload (Không đưa lên Git để tránh nặng)
+polycafe-api/uploads/
+uploads/
+
+# Các file rác hệ điều hành
+.DS_Store
+Thumbs.db
